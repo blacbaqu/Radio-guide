@@ -13,7 +13,7 @@ http://stream.live.vc.bbcmedia.co.uk/bbc_world_service
 https://ice24.securenetsystems.net/WAMU
 
 #EXTINF:-1 tvg-id="fox-news-radio" tvg-name="FOX News Radio" radio="true" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" group-title="Radio",FOX News Radio
-https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web
+https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc
 
 #EXTINF:-1 tvg-id="irish-pub-radio" tvg-name="Irish Pub Radio" radio="true" tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/59/34/62/593462df-3c4f-7b7d-3d68-b7b9e765ae90/mza_15535570915917142298.jpg/600x600bb.jpg" group-title="Radio",Irish Pub Radio
 http://solid24.streamupsolutions.com:8026/stream
@@ -36,7 +36,7 @@ https://wdcb-ice.streamguys1.com/wdcb128
 #EXTINF:-1 tvg-id="wgn-radio-720-am-chicago" tvg-name="WGN Radio 720 AM Chicago" radio="true" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/00/WGN_720_logo_for_site_2013_sized.png" group-title="Radio",WGN Radio 720 AM Chicago
 http://stream.abacast.net/direct/wgnam-wgnammp3-ibc2
 
-#EXTINF:-1 tvg-id="wls" tvg-name="WLS AM 890" radio="true" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d5/WLS_%28AM%29_logo.png" group-title="Talk",WLS AM 890
+#EXTINF:-1 tvg-id="wls" tvg-name="WLS AM 890" radio="true" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d5/WLS_%28AM%29_logo.png" group-title="Radio",WLS AM 890
 https://playerservices.streamtheworld.com/api/livestream-redirect/WLSAM.mp3
 
 #EXTINF:-1 tvg-id="wmvp-espn-1000" tvg-name="WMVP ESPN 1000" radio="true" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a6/ESPNRadio_1000_2012.png" group-title="Radio",WMVP ESPN 1000
