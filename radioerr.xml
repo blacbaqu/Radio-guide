@@ -5473,394 +5473,492 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
   </programme>
   <channel id="fox-news-radio">
     <display-name>FOX News Radio</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </channel>
   <programme start="20261230060000 +0000" stop="20261230070000 +0000" channel="fox-news-radio">
     <title>Gutfeld! (Encore)</title>
     <desc>Greg Gutfeld examines the news of the day with a satiric and humorous spin alongside guests.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20261230070000 +0000" stop="20261230080000 +0000" channel="fox-news-radio">
     <title>The Ingraham Angle (Encore)</title>
     <desc>Laura Ingraham cuts through the Washington spin to examine policy, culture, and current affairs.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20261230080000 +0000" stop="20261230110000 +0000" channel="fox-news-radio">
     <title>FOX News Radio Overnight</title>
     <desc>Headlines, analysis, and top stories from FOX News Radio.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20261230110000 +0000" stop="20261230120000 +0000" channel="fox-news-radio">
     <title>FOX News Rundown</title>
     <desc>A deeper look at the major stories shaping the national conversation.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20261230120000 +0000" stop="20261230130000 +0000" channel="fox-news-radio">
     <title>Gutfeld! (Encore)</title>
     <desc>Greg Gutfeld examines the news of the day with a satiric and humorous spin alongside guests.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20261230130000 +0000" stop="20261230140000 +0000" channel="fox-news-radio">
     <title>Jesse Watters Primetime (Encore)</title>
     <desc>Jesse Watters takes a unique look at American news, politics, and culture.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20261230140000 +0000" stop="20261230170000 +0000" channel="fox-news-radio">
     <title>The Brian Kilmeade Show</title>
     <desc>Brian Kilmeade discusses breaking news, politics, sports, and entertainment.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20261230170000 +0000" stop="20261230200000 +0000" channel="fox-news-radio">
     <title>FOX Across America with Jimmy Failla</title>
     <desc>Jimmy Failla brings humor and perspective to the day's headlines and politics.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20261230200000 +0000" stop="20261230230000 +0000" channel="fox-news-radio">
     <title>The Guy Benson Show</title>
     <desc>Political analysis, commentary, interviews, and listener discussion.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="fox-news-radio">
     <title>Will Cain Country</title>
     <desc>News, politics, sports, and culture with Will Cain.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="fox-news-radio">
     <title>The Five (Encore)</title>
     <desc>An encore presentation featuring discussion and analysis of the day's top stories.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20261231010000 +0000" stop="20261231020000 +0000" channel="fox-news-radio">
     <title>Special Report w/ Bret Baier (Encore)</title>
     <desc>Encore presentation of top political reporting, newsmaker interviews, and the All-Star panel.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20261231020000 +0000" stop="20261231030000 +0000" channel="fox-news-radio">
     <title>The Ingraham Angle (Encore)</title>
     <desc>Laura Ingraham cuts through the Washington spin to examine policy, culture, and current affairs.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="fox-news-radio">
     <title>Jesse Watters Primetime (Encore)</title>
     <desc>Jesse Watters takes a unique look at American news, politics, and culture.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20261231040000 +0000" stop="20261231050000 +0000" channel="fox-news-radio">
     <title>Hannity (Encore)</title>
     <desc>Sean Hannity showcases his candid commentary and interviews with the day's top newsmakers.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20261231050000 +0000" stop="20261231060000 +0000" channel="fox-news-radio">
     <title>FOX Across America with Jimmy Failla</title>
     <desc>Jimmy Failla brings humor and perspective to the day's headlines and politics.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20261231060000 +0000" stop="20261231070000 +0000" channel="fox-news-radio">
     <title>Gutfeld! (Encore)</title>
     <desc>Greg Gutfeld examines the news of the day with a satiric and humorous spin alongside guests.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20261231070000 +0000" stop="20261231080000 +0000" channel="fox-news-radio">
     <title>The Ingraham Angle (Encore)</title>
     <desc>Laura Ingraham cuts through the Washington spin to examine policy, culture, and current affairs.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20261231080000 +0000" stop="20261231110000 +0000" channel="fox-news-radio">
     <title>FOX News Radio Overnight</title>
     <desc>Headlines, analysis, and top stories from FOX News Radio.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="fox-news-radio">
     <title>FOX News Rundown</title>
     <desc>A deeper look at the major stories shaping the national conversation.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20261231120000 +0000" stop="20261231130000 +0000" channel="fox-news-radio">
     <title>Gutfeld! (Encore)</title>
     <desc>Greg Gutfeld examines the news of the day with a satiric and humorous spin alongside guests.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20261231130000 +0000" stop="20261231140000 +0000" channel="fox-news-radio">
     <title>Jesse Watters Primetime (Encore)</title>
     <desc>Jesse Watters takes a unique look at American news, politics, and culture.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20261231140000 +0000" stop="20261231170000 +0000" channel="fox-news-radio">
     <title>The Brian Kilmeade Show</title>
     <desc>Brian Kilmeade discusses breaking news, politics, sports, and entertainment.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20261231170000 +0000" stop="20261231200000 +0000" channel="fox-news-radio">
     <title>FOX Across America with Jimmy Failla</title>
     <desc>Jimmy Failla brings humor and perspective to the day's headlines and politics.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20261231200000 +0000" stop="20261231230000 +0000" channel="fox-news-radio">
     <title>The Guy Benson Show</title>
     <desc>Political analysis, commentary, interviews, and listener discussion.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20261231230000 +0000" stop="20270101000000 +0000" channel="fox-news-radio">
     <title>Will Cain Country</title>
     <desc>News, politics, sports, and culture with Will Cain.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="fox-news-radio">
     <title>The Five (Encore)</title>
     <desc>An encore presentation featuring discussion and analysis of the day's top stories.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="fox-news-radio">
     <title>Special Report w/ Bret Baier (Encore)</title>
     <desc>Encore presentation of top political reporting, newsmaker interviews, and the All-Star panel.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="fox-news-radio">
     <title>The Ingraham Angle (Encore)</title>
     <desc>Laura Ingraham cuts through the Washington spin to examine policy, culture, and current affairs.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="fox-news-radio">
     <title>Jesse Watters Primetime (Encore)</title>
     <desc>Jesse Watters takes a unique look at American news, politics, and culture.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270101040000 +0000" stop="20270101050000 +0000" channel="fox-news-radio">
     <title>Hannity (Encore)</title>
     <desc>Sean Hannity showcases his candid commentary and interviews with the day's top newsmakers.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270101050000 +0000" stop="20270101060000 +0000" channel="fox-news-radio">
     <title>FOX Across America with Jimmy Failla</title>
     <desc>Jimmy Failla brings humor and perspective to the day's headlines and politics.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270101060000 +0000" stop="20270101070000 +0000" channel="fox-news-radio">
     <title>Gutfeld! (Encore)</title>
     <desc>Greg Gutfeld examines the news of the day with a satiric and humorous spin alongside guests.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270101070000 +0000" stop="20270101080000 +0000" channel="fox-news-radio">
     <title>The Ingraham Angle (Encore)</title>
     <desc>Laura Ingraham cuts through the Washington spin to examine policy, culture, and current affairs.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270101080000 +0000" stop="20270101110000 +0000" channel="fox-news-radio">
     <title>FOX News Radio Overnight</title>
     <desc>Headlines, analysis, and top stories from FOX News Radio.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="fox-news-radio">
     <title>FOX News Rundown</title>
     <desc>A deeper look at the major stories shaping the national conversation.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270101120000 +0000" stop="20270101130000 +0000" channel="fox-news-radio">
     <title>Gutfeld! (Encore)</title>
     <desc>Greg Gutfeld examines the news of the day with a satiric and humorous spin alongside guests.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270101130000 +0000" stop="20270101140000 +0000" channel="fox-news-radio">
     <title>Jesse Watters Primetime (Encore)</title>
     <desc>Jesse Watters takes a unique look at American news, politics, and culture.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270101140000 +0000" stop="20270101170000 +0000" channel="fox-news-radio">
     <title>The Brian Kilmeade Show</title>
     <desc>Brian Kilmeade discusses breaking news, politics, sports, and entertainment.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270101170000 +0000" stop="20270101200000 +0000" channel="fox-news-radio">
     <title>FOX Across America with Jimmy Failla</title>
     <desc>Jimmy Failla brings humor and perspective to the day's headlines and politics.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270101200000 +0000" stop="20270101230000 +0000" channel="fox-news-radio">
     <title>The Guy Benson Show</title>
     <desc>Political analysis, commentary, interviews, and listener discussion.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="fox-news-radio">
     <title>Will Cain Country</title>
     <desc>News, politics, sports, and culture with Will Cain.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="fox-news-radio">
     <title>The Five (Encore)</title>
     <desc>An encore presentation featuring discussion and analysis of the day's top stories.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270102010000 +0000" stop="20270102020000 +0000" channel="fox-news-radio">
     <title>Special Report w/ Bret Baier (Encore)</title>
     <desc>Encore presentation of top political reporting, newsmaker interviews, and the All-Star panel.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270102020000 +0000" stop="20270102030000 +0000" channel="fox-news-radio">
     <title>The Ingraham Angle (Encore)</title>
     <desc>Laura Ingraham cuts through the Washington spin to examine policy, culture, and current affairs.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270102030000 +0000" stop="20270102040000 +0000" channel="fox-news-radio">
     <title>Jesse Watters Primetime (Encore)</title>
     <desc>Jesse Watters takes a unique look at American news, politics, and culture.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270102040000 +0000" stop="20270102050000 +0000" channel="fox-news-radio">
     <title>Hannity (Encore)</title>
     <desc>Sean Hannity showcases his candid commentary and interviews with the day's top newsmakers.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270102050000 +0000" stop="20270102060000 +0000" channel="fox-news-radio">
     <title>FOX Across America with Jimmy Failla</title>
     <desc>Jimmy Failla brings humor and perspective to the day's headlines and politics.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270102060000 +0000" stop="20270102100000 +0000" channel="fox-news-radio">
     <title>FOX News Radio Overnight</title>
     <desc>Headlines, analysis, and top stories from FOX News Radio.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270102100000 +0000" stop="20270102110000 +0000" channel="fox-news-radio">
     <title>FOX News Rundown: From Washington</title>
     <desc>Analysis of the biggest stories and debates coming from Washington.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270102110000 +0000" stop="20270102140000 +0000" channel="fox-news-radio">
     <title>Weekend News Briefing</title>
     <desc>Top stories, analysis, and news coverage from across the nation and around the world.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270102140000 +0000" stop="20270102170000 +0000" channel="fox-news-radio">
     <title>Best of The Brian Kilmeade Show</title>
     <desc>Highlights and interviews from The Brian Kilmeade Show.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270102170000 +0000" stop="20270102200000 +0000" channel="fox-news-radio">
     <title>Best of FOX Across America</title>
     <desc>Favorite conversations and moments from FOX Across America.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270102200000 +0000" stop="20270102230000 +0000" channel="fox-news-radio">
     <title>Best of The Guy Benson Show</title>
     <desc>A collection of standout interviews and commentary from The Guy Benson Show.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270102230000 +0000" stop="20270103060000 +0000" channel="fox-news-radio">
     <title>FOX News Radio Weekend</title>
     <desc>News coverage, interviews, analysis, and weekend programming from FOX News Radio.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270103060000 +0000" stop="20270103100000 +0000" channel="fox-news-radio">
     <title>FOX News Radio Overnight</title>
     <desc>Headlines, analysis, and top stories from FOX News Radio.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270103100000 +0000" stop="20270103110000 +0000" channel="fox-news-radio">
     <title>FOX News Rundown: From Washington</title>
     <desc>Analysis of the biggest stories and debates coming from Washington.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270103110000 +0000" stop="20270103140000 +0000" channel="fox-news-radio">
     <title>Weekend News Briefing</title>
     <desc>Top stories, analysis, and news coverage from across the nation and around the world.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270103140000 +0000" stop="20270103150000 +0000" channel="fox-news-radio">
     <title>Jason in the House</title>
     <desc>Jason Chaffetz explores politics, culture, and current events.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270103150000 +0000" stop="20270103160000 +0000" channel="fox-news-radio">
     <title>The Bret Baier Show</title>
     <desc>Conversations with lawmakers, business leaders, and newsmakers.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270103160000 +0000" stop="20270103170000 +0000" channel="fox-news-radio">
     <title>FOX News Sunday</title>
     <desc>Shannon Bream interviews political, business, and public affairs leaders.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270103170000 +0000" stop="20270103200000 +0000" channel="fox-news-radio">
     <title>Best of The Brian Kilmeade Show</title>
     <desc>Highlights and interviews from The Brian Kilmeade Show.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270103200000 +0000" stop="20270103230000 +0000" channel="fox-news-radio">
     <title>Best of FOX Across America</title>
     <desc>Favorite conversations and moments from FOX Across America.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270103230000 +0000" stop="20270104020000 +0000" channel="fox-news-radio">
     <title>Best of The Guy Benson Show</title>
     <desc>A collection of standout interviews and commentary from The Guy Benson Show.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270104020000 +0000" stop="20270104060000 +0000" channel="fox-news-radio">
     <title>FOX News Radio Weekend</title>
     <desc>News coverage, interviews, analysis, and weekend programming from FOX News Radio.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270104060000 +0000" stop="20270104070000 +0000" channel="fox-news-radio">
     <title>Gutfeld! (Encore)</title>
     <desc>Greg Gutfeld examines the news of the day with a satiric and humorous spin alongside guests.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270104070000 +0000" stop="20270104080000 +0000" channel="fox-news-radio">
     <title>The Ingraham Angle (Encore)</title>
     <desc>Laura Ingraham cuts through the Washington spin to examine policy, culture, and current affairs.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270104080000 +0000" stop="20270104110000 +0000" channel="fox-news-radio">
     <title>FOX News Radio Overnight</title>
     <desc>Headlines, analysis, and top stories from FOX News Radio.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270104110000 +0000" stop="20270104120000 +0000" channel="fox-news-radio">
     <title>FOX News Rundown</title>
     <desc>A deeper look at the major stories shaping the national conversation.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270104120000 +0000" stop="20270104130000 +0000" channel="fox-news-radio">
     <title>Gutfeld! (Encore)</title>
     <desc>Greg Gutfeld examines the news of the day with a satiric and humorous spin alongside guests.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270104130000 +0000" stop="20270104140000 +0000" channel="fox-news-radio">
     <title>Jesse Watters Primetime (Encore)</title>
     <desc>Jesse Watters takes a unique look at American news, politics, and culture.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270104140000 +0000" stop="20270104170000 +0000" channel="fox-news-radio">
     <title>The Brian Kilmeade Show</title>
     <desc>Brian Kilmeade discusses breaking news, politics, sports, and entertainment.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270104170000 +0000" stop="20270104200000 +0000" channel="fox-news-radio">
     <title>FOX Across America with Jimmy Failla</title>
     <desc>Jimmy Failla brings humor and perspective to the day's headlines and politics.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270104200000 +0000" stop="20270104230000 +0000" channel="fox-news-radio">
     <title>The Guy Benson Show</title>
     <desc>Political analysis, commentary, interviews, and listener discussion.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270104230000 +0000" stop="20270105000000 +0000" channel="fox-news-radio">
     <title>Will Cain Country</title>
     <desc>News, politics, sports, and culture with Will Cain.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270105000000 +0000" stop="20270105010000 +0000" channel="fox-news-radio">
     <title>The Five (Encore)</title>
     <desc>An encore presentation featuring discussion and analysis of the day's top stories.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270105010000 +0000" stop="20270105020000 +0000" channel="fox-news-radio">
     <title>Special Report w/ Bret Baier (Encore)</title>
     <desc>Encore presentation of top political reporting, newsmaker interviews, and the All-Star panel.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270105020000 +0000" stop="20270105030000 +0000" channel="fox-news-radio">
     <title>The Ingraham Angle (Encore)</title>
     <desc>Laura Ingraham cuts through the Washington spin to examine policy, culture, and current affairs.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270105030000 +0000" stop="20270105040000 +0000" channel="fox-news-radio">
     <title>Jesse Watters Primetime (Encore)</title>
     <desc>Jesse Watters takes a unique look at American news, politics, and culture.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270105040000 +0000" stop="20270105050000 +0000" channel="fox-news-radio">
     <title>Hannity (Encore)</title>
     <desc>Sean Hannity showcases his candid commentary and interviews with the day's top newsmakers.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270105050000 +0000" stop="20270105060000 +0000" channel="fox-news-radio">
     <title>FOX Across America with Jimmy Failla</title>
     <desc>Jimmy Failla brings humor and perspective to the day's headlines and politics.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270105060000 +0000" stop="20270105070000 +0000" channel="fox-news-radio">
     <title>Gutfeld! (Encore)</title>
     <desc>Greg Gutfeld examines the news of the day with a satiric and humorous spin alongside guests.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270105070000 +0000" stop="20270105080000 +0000" channel="fox-news-radio">
     <title>The Ingraham Angle (Encore)</title>
     <desc>Laura Ingraham cuts through the Washington spin to examine policy, culture, and current affairs.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270105080000 +0000" stop="20270105110000 +0000" channel="fox-news-radio">
     <title>FOX News Radio Overnight</title>
     <desc>Headlines, analysis, and top stories from FOX News Radio.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270105110000 +0000" stop="20270105120000 +0000" channel="fox-news-radio">
     <title>FOX News Rundown</title>
     <desc>A deeper look at the major stories shaping the national conversation.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270105120000 +0000" stop="20270105130000 +0000" channel="fox-news-radio">
     <title>Gutfeld! (Encore)</title>
     <desc>Greg Gutfeld examines the news of the day with a satiric and humorous spin alongside guests.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270105130000 +0000" stop="20270105140000 +0000" channel="fox-news-radio">
     <title>Jesse Watters Primetime (Encore)</title>
     <desc>Jesse Watters takes a unique look at American news, politics, and culture.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270105140000 +0000" stop="20270105170000 +0000" channel="fox-news-radio">
     <title>The Brian Kilmeade Show</title>
     <desc>Brian Kilmeade discusses breaking news, politics, sports, and entertainment.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270105170000 +0000" stop="20270105200000 +0000" channel="fox-news-radio">
     <title>FOX Across America with Jimmy Failla</title>
     <desc>Jimmy Failla brings humor and perspective to the day's headlines and politics.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270105200000 +0000" stop="20270105230000 +0000" channel="fox-news-radio">
     <title>The Guy Benson Show</title>
     <desc>Political analysis, commentary, interviews, and listener discussion.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270105230000 +0000" stop="20270106000000 +0000" channel="fox-news-radio">
     <title>Will Cain Country</title>
     <desc>News, politics, sports, and culture with Will Cain.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270106000000 +0000" stop="20270106010000 +0000" channel="fox-news-radio">
     <title>The Five (Encore)</title>
     <desc>An encore presentation featuring discussion and analysis of the day's top stories.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270106010000 +0000" stop="20270106020000 +0000" channel="fox-news-radio">
     <title>Special Report w/ Bret Baier (Encore)</title>
     <desc>Encore presentation of top political reporting, newsmaker interviews, and the All-Star panel.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270106020000 +0000" stop="20270106030000 +0000" channel="fox-news-radio">
     <title>The Ingraham Angle (Encore)</title>
     <desc>Laura Ingraham cuts through the Washington spin to examine policy, culture, and current affairs.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270106030000 +0000" stop="20270106040000 +0000" channel="fox-news-radio">
     <title>Jesse Watters Primetime (Encore)</title>
     <desc>Jesse Watters takes a unique look at American news, politics, and culture.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270106040000 +0000" stop="20270106050000 +0000" channel="fox-news-radio">
     <title>Hannity (Encore)</title>
     <desc>Sean Hannity showcases his candid commentary and interviews with the day's top newsmakers.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <programme start="20270106050000 +0000" stop="20270106060000 +0000" channel="fox-news-radio">
     <title>FOX Across America with Jimmy Failla</title>
     <desc>Jimmy Failla brings humor and perspective to the day's headlines and politics.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </programme>
   <channel id="wsm">
     <display-name>WSM 650 AM Nashville</display-name>
