@@ -6,7 +6,7 @@ https://streams.90s90s.de/pop/mp3-192/streams.90s90s.de/
 #EXTINF:-1 tvg-id="ambient-sleeping-pill" tvg-name="Ambient Sleeping Pill" radio="true" tvg-logo="https://raw.githubusercontent.com/blacbaqu/Radio-guide/main/logos/ambient-sleeping-pill.png" group-title="Radio",Ambient Sleeping Pill
 http://radio.stereoscenic.com/asp-h
 
-#EXTINF:-1 tvg-id="bbc-radio" tvg-name="BBC Radio" radio="true" tvg-logo="https://raw.githubusercontent.com/blacbaqu/Radio-guide/main/logos/bbc-world-service.png" group-title="Radio",BBC Radio
+#EXTINF:-1 tvg-id="bbc-radio" tvg-name="BBC World Service" radio="true" tvg-logo="https://raw.githubusercontent.com/blacbaqu/Radio-guide/main/logos/bbc-world-service.png" group-title="Radio",BBC World Service
 http://stream.live.vc.bbcmedia.co.uk/bbc_world_service
 
 #EXTINF:-1 tvg-id="bluegrass-country" tvg-name="Bluegrass Country" radio="true" tvg-logo="https://raw.githubusercontent.com/blacbaqu/Radio-guide/main/logos/bluegrass-country.png" group-title="Radio",Bluegrass Country
