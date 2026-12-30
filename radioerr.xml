@@ -4,26 +4,6 @@
     <display-name>WSCR 670 The Score</display-name>
     <icon src="https://radioimg.audacy.com/aud-opsconsole-media-images-prod-prod/WWOSports247-LynnellWillingham-1766521578820.jpg" />
   </channel>
-  <programme start="20261230040000 +0000" stop="20261230060000 +0000" channel="wscr-670-the-score">
-    <title>Westwood One Sports Night with Lynnell Willingham</title>
-    <desc>Lynnell Willingham brings undeniable energy every time he’s on the mic. His larger-than-life presence, and tell it to your face mentality will ignite Westwood One Sports Night into spirited, opinion-packed conversations that keep fans locked in.</desc>
-    <icon src="https://radioimg.audacy.com/aud-opsconsole-media-images-prod-prod/WWOSports247-LynnellWillingham-1766521578820.jpg" />
-  </programme>
-  <programme start="20261230060000 +0000" stop="20261230100000 +0000" channel="wscr-670-the-score">
-    <title>Westwood One Sports Night with Lynnell Willingham</title>
-    <desc>Lynnell Willingham brings undeniable energy every time he’s on the mic. His larger-than-life presence, and tell it to your face mentality will ignite Westwood One Sports Night into spirited, opinion-packed conversations that keep fans locked in.</desc>
-    <icon src="https://radioimg.audacy.com/aud-opsconsole-media-images-prod-prod/WWOSports247-LynnellWillingham-1766521578820.jpg" />
-  </programme>
-  <programme start="20261230100000 +0000" stop="20261230110000 +0000" channel="wscr-670-the-score">
-    <title>Best of the Score</title>
-    <desc>Best of the Score. Broadcast on WSCR 670 The Score.</desc>
-    <icon src="https://radioimg.audacy.com/aud-opsconsole-media-images-prod-prod/WSCRAM_1043_BestOfTheScore-1770042657612.jpg" />
-  </programme>
-  <programme start="20261230110000 +0000" stop="20261230160000 +0000" channel="wscr-670-the-score">
-    <title>Haugh &amp; Payton Show</title>
-    <desc>David Haugh and Jarrett Payton discuss the top sports storylines in Chicago and beyond.</desc>
-    <icon src="https://radioimg.audacy.com/aud-opsconsole-media-images-prod-prod/HaughPayton_14-1787947838382.jpg" />
-  </programme>
   <programme start="20261230160000 +0000" stop="20261230200000 +0000" channel="wscr-670-the-score">
     <title>Rahimi &amp; Grote Show</title>
     <desc>Leila Rahimi and Mark Grote bring you fun, compelling Chicago sports talk with great listener interaction.</desc>
@@ -44,12 +24,7 @@
     <desc>Bulls Radio. Broadcast on WSCR 670 The Score.</desc>
     <icon src="https://radioimg.audacy.com/aud-opsconsole-media-images-prod-prod/WWOSports247-LynnellWillingham-1766521578820.jpg" />
   </programme>
-  <programme start="20261231040000 +0000" stop="20261231060000 +0000" channel="wscr-670-the-score">
-    <title>Westwood One Sports Night with Lynnell Willingham and Josh Graham</title>
-    <desc>Westwood One Sports Night with Lynnell Willingham and Josh Graham. Broadcast on WSCR 670 The Score.</desc>
-    <icon src="https://radioimg.audacy.com/aud-opsconsole-media-images-prod-prod/WestwoodOneSports-LOGO-1766505386317.jpg" />
-  </programme>
-  <programme start="20261231060000 +0000" stop="20261231100000 +0000" channel="wscr-670-the-score">
+  <programme start="20261231040000 +0000" stop="20261231100000 +0000" channel="wscr-670-the-score">
     <title>Westwood One Sports Night with Lynnell Willingham and Josh Graham</title>
     <desc>Westwood One Sports Night with Lynnell Willingham and Josh Graham. Broadcast on WSCR 670 The Score.</desc>
     <icon src="https://radioimg.audacy.com/aud-opsconsole-media-images-prod-prod/WestwoodOneSports-LOGO-1766505386317.jpg" />
@@ -159,12 +134,7 @@
     <desc>Bulls Radio. Broadcast on WSCR 670 The Score.</desc>
     <icon src="https://radioimg.audacy.com/aud-opsconsole-media-images-prod-prod/WWOSports247-LynnellWillingham-1766521578820.jpg" />
   </programme>
-  <programme start="20270103040000 +0000" stop="20270103060000 +0000" channel="wscr-670-the-score">
-    <title>Westwood One Sports Night with Josh Graham</title>
-    <desc>Josh Graham brings a distinctive, national voice to Westwood One Sports Night, rooted in years of covering college and pro sports in ACC country. Josh has a unique perspective on the storylines shaping football, basketball and beyond at every level</desc>
-    <icon src="https://radioimg.audacy.com/aud-opsconsole-media-images-prod-prod/WWOSports247-JoshGraham-1766522169290.jpg" />
-  </programme>
-  <programme start="20270103060000 +0000" stop="20270103080000 +0000" channel="wscr-670-the-score">
+  <programme start="20270103040000 +0000" stop="20270103080000 +0000" channel="wscr-670-the-score">
     <title>Westwood One Sports Night with Josh Graham</title>
     <desc>Josh Graham brings a distinctive, national voice to Westwood One Sports Night, rooted in years of covering college and pro sports in ACC country. Josh has a unique perspective on the storylines shaping football, basketball and beyond at every level</desc>
     <icon src="https://radioimg.audacy.com/aud-opsconsole-media-images-prod-prod/WWOSports247-JoshGraham-1766522169290.jpg" />
@@ -264,12 +234,7 @@
     <desc>Listen to Monday Night Football on Westwood One Sports.</desc>
     <icon src="https://radioimg.audacy.com/aud-opsconsole-media-images-prod-prod/WestwoodOneSports-LOGO-1766975752613.jpg" />
   </programme>
-  <programme start="20270105050000 +0000" stop="20270105060000 +0000" channel="wscr-670-the-score">
-    <title>Westwood One Sports Night with Lynnell Willingham</title>
-    <desc>Lynnell Willingham brings undeniable energy every time he’s on the mic. His larger-than-life presence, and tell it to your face mentality will ignite Westwood One Sports Night into spirited, opinion-packed conversations that keep fans locked in.</desc>
-    <icon src="https://radioimg.audacy.com/aud-opsconsole-media-images-prod-prod/WWOSports247-LynnellWillingham-1766521578820.jpg" />
-  </programme>
-  <programme start="20270105060000 +0000" stop="20270105100000 +0000" channel="wscr-670-the-score">
+  <programme start="20270105050000 +0000" stop="20270105100000 +0000" channel="wscr-670-the-score">
     <title>Westwood One Sports Night with Lynnell Willingham</title>
     <desc>Lynnell Willingham brings undeniable energy every time he’s on the mic. His larger-than-life presence, and tell it to your face mentality will ignite Westwood One Sports Night into spirited, opinion-packed conversations that keep fans locked in.</desc>
     <icon src="https://radioimg.audacy.com/aud-opsconsole-media-images-prod-prod/WWOSports247-LynnellWillingham-1766521578820.jpg" />
@@ -297,24 +262,6 @@
   <channel id="a.m.-ambient">
     <display-name>a.m. ambient</display-name>
   </channel>
-  <programme start="20261230060000 +0000" stop="20261230090000 +0000" channel="a.m.-ambient">
-    <title>Midnight Glow</title>
-    <desc>Gentle ambient music for overnight listening, featuring warm textures and quiet atmospheres.
-
-a.m. ambient is an internet radio stream featuring bright and positive ambient music. The day-time counterpart to our sister station Ambient Sleeping Pill.</desc>
-  </programme>
-  <programme start="20261230090000 +0000" stop="20261230120000 +0000" channel="a.m.-ambient">
-    <title>First Light</title>
-    <desc>Soft drones and delicate melodies as night gradually gives way to morning.
-
-a.m. ambient is an internet radio stream featuring bright and positive ambient music. The day-time counterpart to our sister station Ambient Sleeping Pill.</desc>
-  </programme>
-  <programme start="20261230120000 +0000" stop="20261230150000 +0000" channel="a.m.-ambient">
-    <title>Sunrise Signals</title>
-    <desc>Bright and uplifting ambient selections to welcome a new day with clarity and optimism.
-
-a.m. ambient is an internet radio stream featuring bright and positive ambient music. The day-time counterpart to our sister station Ambient Sleeping Pill.</desc>
-  </programme>
   <programme start="20261230150000 +0000" stop="20261230180000 +0000" channel="a.m.-ambient">
     <title>Open Skies</title>
     <desc>Expansive ambient music designed to inspire focus, creativity, and forward momentum.
@@ -636,24 +583,6 @@ a.m. ambient is an internet radio stream featuring bright and positive ambient m
   <channel id="ambient-sleeping-pill">
     <display-name>Ambient Sleeping Pill</display-name>
   </channel>
-  <programme start="20261230060000 +0000" stop="20261230090000 +0000" channel="ambient-sleeping-pill">
-    <title>Deep Sleep</title>
-    <desc>Slow-moving ambient soundscapes curated for uninterrupted rest and overnight relaxation.
-
-Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or study; for tuning out distractions or simply relaxing; ad-free, beat-free, never too new-age or dark.</desc>
-  </programme>
-  <programme start="20261230090000 +0000" stop="20261230120000 +0000" channel="ambient-sleeping-pill">
-    <title>Dream States</title>
-    <desc>Ethereal drones and tranquil textures for the quietest hours of the night.
-
-Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or study; for tuning out distractions or simply relaxing; ad-free, beat-free, never too new-age or dark.</desc>
-  </programme>
-  <programme start="20261230120000 +0000" stop="20261230150000 +0000" channel="ambient-sleeping-pill">
-    <title>Dawn Atmospheres</title>
-    <desc>Gentle ambient selections to ease into the morning with calm and clarity.
-
-Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or study; for tuning out distractions or simply relaxing; ad-free, beat-free, never too new-age or dark.</desc>
-  </programme>
   <programme start="20261230150000 +0000" stop="20261230180000 +0000" channel="ambient-sleeping-pill">
     <title>Ambient Workspace</title>
     <desc>Beat-free background music for studying, reading, focus, and concentration.
@@ -975,18 +904,6 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
   <channel id="kgvo">
     <display-name>KGVO 1290 AM Missoula</display-name>
   </channel>
-  <programme start="20261230070000 +0000" stop="20261230120000 +0000" channel="kgvo">
-    <title>Coast to Coast AM</title>
-    <desc>Late-night syndicated radio show covering paranormal, conspiracy, and fringe topics.</desc>
-  </programme>
-  <programme start="20261230120000 +0000" stop="20261230130000 +0000" channel="kgvo">
-    <title>Dan Bongino</title>
-    <desc>Dan Bongino debunks both liberal &amp; conservative rhetoric while tackling the biggest political issues of today.</desc>
-  </programme>
-  <programme start="20261230130000 +0000" stop="20261230150000 +0000" channel="kgvo">
-    <title>Montana Morning</title>
-    <desc>Western Montana's morning newscast hosted by the KGVO news team.</desc>
-  </programme>
   <programme start="20261230150000 +0000" stop="20261230170000 +0000" channel="kgvo">
     <title>Talk Back Missoula</title>
     <desc>Western Montana's only live, interactive radio talk show with Nick Chrestenson &amp; Peter Christian.</desc>
@@ -1011,11 +928,7 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <title>Jesse Kelly</title>
     <desc>Political commentary and cultural analysis.</desc>
   </programme>
-  <programme start="20261231060000 +0000" stop="20261231070000 +0000" channel="kgvo">
-    <title>Coast to Coast AM</title>
-    <desc>Late-night syndicated radio show covering paranormal, conspiracy, and fringe topics.</desc>
-  </programme>
-  <programme start="20261231070000 +0000" stop="20261231120000 +0000" channel="kgvo">
+  <programme start="20261231060000 +0000" stop="20261231120000 +0000" channel="kgvo">
     <title>Coast to Coast AM</title>
     <desc>Late-night syndicated radio show covering paranormal, conspiracy, and fringe topics.</desc>
   </programme>
@@ -1051,11 +964,7 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <title>Jesse Kelly</title>
     <desc>Political commentary and cultural analysis.</desc>
   </programme>
-  <programme start="20270101060000 +0000" stop="20270101070000 +0000" channel="kgvo">
-    <title>Coast to Coast AM</title>
-    <desc>Late-night syndicated radio show covering paranormal, conspiracy, and fringe topics.</desc>
-  </programme>
-  <programme start="20270101070000 +0000" stop="20270101120000 +0000" channel="kgvo">
+  <programme start="20270101060000 +0000" stop="20270101120000 +0000" channel="kgvo">
     <title>Coast to Coast AM</title>
     <desc>Late-night syndicated radio show covering paranormal, conspiracy, and fringe topics.</desc>
   </programme>
@@ -1091,11 +1000,7 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <title>Jesse Kelly</title>
     <desc>Political commentary and cultural analysis.</desc>
   </programme>
-  <programme start="20270102060000 +0000" stop="20270102070000 +0000" channel="kgvo">
-    <title>Coast to Coast AM</title>
-    <desc>Late-night syndicated radio show covering paranormal, conspiracy, and fringe topics.</desc>
-  </programme>
-  <programme start="20270102070000 +0000" stop="20270102130000 +0000" channel="kgvo">
+  <programme start="20270102060000 +0000" stop="20270102130000 +0000" channel="kgvo">
     <title>Coast to Coast AM</title>
     <desc>Late-night syndicated radio show covering paranormal, conspiracy, and fringe topics.</desc>
   </programme>
@@ -1127,11 +1032,7 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <title>Clay Travis &amp; Buck Sexton</title>
     <desc>National political commentary and news analysis.</desc>
   </programme>
-  <programme start="20270103020000 +0000" stop="20270103070000 +0000" channel="kgvo">
-    <title>Coast to Coast AM</title>
-    <desc>Late-night syndicated radio show covering paranormal, conspiracy, and fringe topics.</desc>
-  </programme>
-  <programme start="20270103070000 +0000" stop="20270103130000 +0000" channel="kgvo">
+  <programme start="20270103020000 +0000" stop="20270103130000 +0000" channel="kgvo">
     <title>Coast to Coast AM</title>
     <desc>Late-night syndicated radio show covering paranormal, conspiracy, and fringe topics.</desc>
   </programme>
@@ -1183,11 +1084,7 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <title>The Bill Cunningham Show</title>
     <desc>Hard-hitting commentary and guests with two-time Marconi award winner Bill Cunningham.</desc>
   </programme>
-  <programme start="20270104060000 +0000" stop="20270104070000 +0000" channel="kgvo">
-    <title>Coast to Coast AM</title>
-    <desc>Late-night syndicated radio show covering paranormal, conspiracy, and fringe topics.</desc>
-  </programme>
-  <programme start="20270104070000 +0000" stop="20270104120000 +0000" channel="kgvo">
+  <programme start="20270104060000 +0000" stop="20270104120000 +0000" channel="kgvo">
     <title>Coast to Coast AM</title>
     <desc>Late-night syndicated radio show covering paranormal, conspiracy, and fringe topics.</desc>
   </programme>
@@ -1223,11 +1120,7 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <title>Jesse Kelly</title>
     <desc>Political commentary and cultural analysis.</desc>
   </programme>
-  <programme start="20270105060000 +0000" stop="20270105070000 +0000" channel="kgvo">
-    <title>Coast to Coast AM</title>
-    <desc>Late-night syndicated radio show covering paranormal, conspiracy, and fringe topics.</desc>
-  </programme>
-  <programme start="20270105070000 +0000" stop="20270105120000 +0000" channel="kgvo">
+  <programme start="20270105060000 +0000" stop="20270105120000 +0000" channel="kgvo">
     <title>Coast to Coast AM</title>
     <desc>Late-night syndicated radio show covering paranormal, conspiracy, and fringe topics.</desc>
   </programme>
@@ -1271,16 +1164,6 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <display-name>WDCB 90.9 FM Chicago</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Wdcb-jazz.png" />
   </channel>
-  <programme start="20261230060000 +0000" stop="20261230110000 +0000" channel="wdcb-90.9-fm-chicago">
-    <title>DCB Jazz</title>
-    <desc>Mainstream, classic, and modern jazz handpicked by WDCB hosts, highlighting legendary recordings and Chicago's jazz scene.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Wdcb-jazz.png" />
-  </programme>
-  <programme start="20261230110000 +0000" stop="20261230150000 +0000" channel="wdcb-90.9-fm-chicago">
-    <title>First Light</title>
-    <desc>Early morning jazz, acoustic melodies, and standards to start the Chicago day.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Wdcb-jazz.png" />
-  </programme>
   <programme start="20261230150000 +0000" stop="20261230200000 +0000" channel="wdcb-90.9-fm-chicago">
     <title>DCB Jazz</title>
     <desc>Mainstream, classic, and modern jazz handpicked by WDCB hosts, highlighting legendary recordings and Chicago's jazz scene.</desc>
@@ -1306,12 +1189,7 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <desc>Classic Chicago blues, delta standards, jump blues, and modern cuts hosted by veteran WDCB blues authorities.</desc>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Wdcb-jazz.png" />
   </programme>
-  <programme start="20261231040000 +0000" stop="20261231060000 +0000" channel="wdcb-90.9-fm-chicago">
-    <title>DCB Jazz</title>
-    <desc>Mainstream, classic, and modern jazz handpicked by WDCB hosts, highlighting legendary recordings and Chicago's jazz scene.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Wdcb-jazz.png" />
-  </programme>
-  <programme start="20261231060000 +0000" stop="20261231110000 +0000" channel="wdcb-90.9-fm-chicago">
+  <programme start="20261231040000 +0000" stop="20261231110000 +0000" channel="wdcb-90.9-fm-chicago">
     <title>DCB Jazz</title>
     <desc>Mainstream, classic, and modern jazz handpicked by WDCB hosts, highlighting legendary recordings and Chicago's jazz scene.</desc>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Wdcb-jazz.png" />
@@ -1346,12 +1224,7 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <desc>Classic Chicago blues, delta standards, jump blues, and modern cuts hosted by veteran WDCB blues authorities.</desc>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Wdcb-jazz.png" />
   </programme>
-  <programme start="20270101040000 +0000" stop="20270101060000 +0000" channel="wdcb-90.9-fm-chicago">
-    <title>DCB Jazz</title>
-    <desc>Mainstream, classic, and modern jazz handpicked by WDCB hosts, highlighting legendary recordings and Chicago's jazz scene.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Wdcb-jazz.png" />
-  </programme>
-  <programme start="20270101060000 +0000" stop="20270101110000 +0000" channel="wdcb-90.9-fm-chicago">
+  <programme start="20270101040000 +0000" stop="20270101110000 +0000" channel="wdcb-90.9-fm-chicago">
     <title>DCB Jazz</title>
     <desc>Mainstream, classic, and modern jazz handpicked by WDCB hosts, highlighting legendary recordings and Chicago's jazz scene.</desc>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Wdcb-jazz.png" />
@@ -1471,12 +1344,7 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <desc>Steve Darnall presents classic Old Time Radio broadcasts from the 1930s, 40s, and 50s, complete with historical commentary.</desc>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Wdcb-jazz.png" />
   </programme>
-  <programme start="20270104050000 +0000" stop="20270104060000 +0000" channel="wdcb-90.9-fm-chicago">
-    <title>DCB Jazz</title>
-    <desc>Mainstream, classic, and modern jazz handpicked by WDCB hosts, highlighting legendary recordings and Chicago's jazz scene.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Wdcb-jazz.png" />
-  </programme>
-  <programme start="20270104060000 +0000" stop="20270104110000 +0000" channel="wdcb-90.9-fm-chicago">
+  <programme start="20270104050000 +0000" stop="20270104110000 +0000" channel="wdcb-90.9-fm-chicago">
     <title>DCB Jazz</title>
     <desc>Mainstream, classic, and modern jazz handpicked by WDCB hosts, highlighting legendary recordings and Chicago's jazz scene.</desc>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Wdcb-jazz.png" />
@@ -1511,12 +1379,7 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <desc>Classic Chicago blues, delta standards, jump blues, and modern cuts hosted by veteran WDCB blues authorities.</desc>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Wdcb-jazz.png" />
   </programme>
-  <programme start="20270105040000 +0000" stop="20270105060000 +0000" channel="wdcb-90.9-fm-chicago">
-    <title>DCB Jazz</title>
-    <desc>Mainstream, classic, and modern jazz handpicked by WDCB hosts, highlighting legendary recordings and Chicago's jazz scene.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Wdcb-jazz.png" />
-  </programme>
-  <programme start="20270105060000 +0000" stop="20270105110000 +0000" channel="wdcb-90.9-fm-chicago">
+  <programme start="20270105040000 +0000" stop="20270105110000 +0000" channel="wdcb-90.9-fm-chicago">
     <title>DCB Jazz</title>
     <desc>Mainstream, classic, and modern jazz handpicked by WDCB hosts, highlighting legendary recordings and Chicago's jazz scene.</desc>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Wdcb-jazz.png" />
@@ -1560,81 +1423,6 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <display-name>90s90s Digital</display-name>
     <icon src="https://images.90s90s.de/files/2025-06/90s90s_team_collage.jpg" />
   </channel>
-  <programme start="20261227230000 +0000" stop="20261228040000 +0000" channel="90s90s-digital">
-    <title>Real 90s Nonstop</title>
-    <desc>Non-stop 90s anthems, pop classics, and dance hits through the day and night without interruption.</desc>
-    <icon src="https://images.90s90s.de/files/2025-06/90s90s_team_collage.jpg" />
-  </programme>
-  <programme start="20261228040000 +0000" stop="20261228090000 +0000" channel="90s90s-digital">
-    <title>Rob Green Morning Show</title>
-    <desc>Wake up with British radio legend Rob Green celebrating the biggest pop, rock, and dance tracks of the 1990s.</desc>
-    <icon src="https://images.90s90s.de/files/2023-07/rob_150130_final_web.jpg" />
-  </programme>
-  <programme start="20261228090000 +0000" stop="20261228140000 +0000" channel="90s90s-digital">
-    <title>Marie in the Midday</title>
-    <desc>Marie takes you through the workday with boyband favorites, Eurodance burners, and quintessential 90s chart-toppers.</desc>
-    <icon src="https://images.90s90s.de/files/2023-07/marie_148299_web.jpg" />
-  </programme>
-  <programme start="20261228140000 +0000" stop="20261228190000 +0000" channel="90s90s-digital">
-    <title>Susanka Afternoon Drive</title>
-    <desc>Afternoon drive anthems, flashback pop, and lively banter with Susanka revisiting the soundtrack of the decade.</desc>
-    <icon src="https://images.90s90s.de/files/2023-07/susanka_149693_final_web.jpg" />
-  </programme>
-  <programme start="20261228190000 +0000" stop="20261228220000 +0000" channel="90s90s-digital">
-    <title>90s90s Special: Club Hits</title>
-    <desc>Pump Up The Jam with the biggest club beats of the 90s, featuring Jamiroquai, Outkast, The Prodigy, Technotronic, and dancefloor anthems.</desc>
-    <icon src="https://images.90s90s.de/files/2025-06/90s90s_team_collage.jpg" />
-  </programme>
-  <programme start="20261228220000 +0000" stop="20261228230000 +0000" channel="90s90s-digital">
-    <title>Real 90s Nonstop</title>
-    <desc>Non-stop 90s anthems, pop classics, and dance hits through the day and night without interruption.</desc>
-    <icon src="https://images.90s90s.de/files/2025-06/90s90s_team_collage.jpg" />
-  </programme>
-  <programme start="20261228230000 +0000" stop="20261229040000 +0000" channel="90s90s-digital">
-    <title>Real 90s Nonstop</title>
-    <desc>Non-stop 90s anthems, pop classics, and dance hits through the day and night without interruption.</desc>
-    <icon src="https://images.90s90s.de/files/2025-06/90s90s_team_collage.jpg" />
-  </programme>
-  <programme start="20261229040000 +0000" stop="20261229090000 +0000" channel="90s90s-digital">
-    <title>Rob Green Morning Show</title>
-    <desc>Wake up with British radio legend Rob Green celebrating the biggest pop, rock, and dance tracks of the 1990s.</desc>
-    <icon src="https://images.90s90s.de/files/2023-07/rob_150130_final_web.jpg" />
-  </programme>
-  <programme start="20261229090000 +0000" stop="20261229140000 +0000" channel="90s90s-digital">
-    <title>Marie in the Midday</title>
-    <desc>Marie takes you through the workday with boyband favorites, Eurodance burners, and quintessential 90s chart-toppers.</desc>
-    <icon src="https://images.90s90s.de/files/2023-07/marie_148299_web.jpg" />
-  </programme>
-  <programme start="20261229140000 +0000" stop="20261229190000 +0000" channel="90s90s-digital">
-    <title>Susanka Afternoon Drive</title>
-    <desc>Afternoon drive anthems, flashback pop, and lively banter with Susanka revisiting the soundtrack of the decade.</desc>
-    <icon src="https://images.90s90s.de/files/2023-07/susanka_149693_final_web.jpg" />
-  </programme>
-  <programme start="20261229190000 +0000" stop="20261229220000 +0000" channel="90s90s-digital">
-    <title>90s90s Special: Club Hits</title>
-    <desc>Pump Up The Jam with the biggest club beats of the 90s, featuring Jamiroquai, Outkast, The Prodigy, Technotronic, and dancefloor anthems.</desc>
-    <icon src="https://images.90s90s.de/files/2025-06/90s90s_team_collage.jpg" />
-  </programme>
-  <programme start="20261229220000 +0000" stop="20261229230000 +0000" channel="90s90s-digital">
-    <title>Real 90s Nonstop</title>
-    <desc>Non-stop 90s anthems, pop classics, and dance hits through the day and night without interruption.</desc>
-    <icon src="https://images.90s90s.de/files/2025-06/90s90s_team_collage.jpg" />
-  </programme>
-  <programme start="20261229230000 +0000" stop="20261230040000 +0000" channel="90s90s-digital">
-    <title>Real 90s Nonstop</title>
-    <desc>Non-stop 90s anthems, pop classics, and dance hits through the day and night without interruption.</desc>
-    <icon src="https://images.90s90s.de/files/2025-06/90s90s_team_collage.jpg" />
-  </programme>
-  <programme start="20261230040000 +0000" stop="20261230090000 +0000" channel="90s90s-digital">
-    <title>Rob Green Morning Show</title>
-    <desc>Wake up with British radio legend Rob Green celebrating the biggest pop, rock, and dance tracks of the 1990s.</desc>
-    <icon src="https://images.90s90s.de/files/2023-07/rob_150130_final_web.jpg" />
-  </programme>
-  <programme start="20261230090000 +0000" stop="20261230140000 +0000" channel="90s90s-digital">
-    <title>Marie in the Midday</title>
-    <desc>Marie takes you through the workday with boyband favorites, Eurodance burners, and quintessential 90s chart-toppers.</desc>
-    <icon src="https://images.90s90s.de/files/2023-07/marie_148299_web.jpg" />
-  </programme>
   <programme start="20261230140000 +0000" stop="20261230190000 +0000" channel="90s90s-digital">
     <title>Susanka Afternoon Drive</title>
     <desc>Afternoon drive anthems, flashback pop, and lively banter with Susanka revisiting the soundtrack of the decade.</desc>
@@ -1645,12 +1433,7 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <desc>Pump Up The Jam with the biggest club beats of the 90s, featuring Jamiroquai, Outkast, The Prodigy, Technotronic, and dancefloor anthems.</desc>
     <icon src="https://images.90s90s.de/files/2025-06/90s90s_team_collage.jpg" />
   </programme>
-  <programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="90s90s-digital">
-    <title>Real 90s Nonstop</title>
-    <desc>Non-stop 90s anthems, pop classics, and dance hits through the day and night without interruption.</desc>
-    <icon src="https://images.90s90s.de/files/2025-06/90s90s_team_collage.jpg" />
-  </programme>
-  <programme start="20261230230000 +0000" stop="20261231040000 +0000" channel="90s90s-digital">
+  <programme start="20261230220000 +0000" stop="20261231040000 +0000" channel="90s90s-digital">
     <title>Real 90s Nonstop</title>
     <desc>Non-stop 90s anthems, pop classics, and dance hits through the day and night without interruption.</desc>
     <icon src="https://images.90s90s.de/files/2025-06/90s90s_team_collage.jpg" />
@@ -1675,12 +1458,7 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <desc>Pump Up The Jam with the biggest club beats of the 90s, featuring Jamiroquai, Outkast, The Prodigy, Technotronic, and dancefloor anthems.</desc>
     <icon src="https://images.90s90s.de/files/2025-06/90s90s_team_collage.jpg" />
   </programme>
-  <programme start="20261231220000 +0000" stop="20261231230000 +0000" channel="90s90s-digital">
-    <title>Real 90s Nonstop</title>
-    <desc>Non-stop 90s anthems, pop classics, and dance hits through the day and night without interruption.</desc>
-    <icon src="https://images.90s90s.de/files/2025-06/90s90s_team_collage.jpg" />
-  </programme>
-  <programme start="20261231230000 +0000" stop="20270101040000 +0000" channel="90s90s-digital">
+  <programme start="20261231220000 +0000" stop="20270101040000 +0000" channel="90s90s-digital">
     <title>Real 90s Nonstop</title>
     <desc>Non-stop 90s anthems, pop classics, and dance hits through the day and night without interruption.</desc>
     <icon src="https://images.90s90s.de/files/2025-06/90s90s_team_collage.jpg" />
@@ -1705,12 +1483,7 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <desc>The ultimate DJ radio mix for the 90s featuring non-stop party rhythms, Eurodance, and iconic club floor-fillers mixed seamlessly back-to-back.</desc>
     <icon src="https://images.90s90s.de/files/2025-06/90s90s_team_collage.jpg" />
   </programme>
-  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="90s90s-digital">
-    <title>Real 90s Nonstop</title>
-    <desc>Non-stop 90s anthems, pop classics, and dance hits through the day and night without interruption.</desc>
-    <icon src="https://images.90s90s.de/files/2025-06/90s90s_team_collage.jpg" />
-  </programme>
-  <programme start="20270101230000 +0000" stop="20270102070000 +0000" channel="90s90s-digital">
+  <programme start="20270101220000 +0000" stop="20270102070000 +0000" channel="90s90s-digital">
     <title>Real 90s Nonstop</title>
     <desc>Non-stop 90s anthems, pop classics, and dance hits through the day and night without interruption.</desc>
     <icon src="https://images.90s90s.de/files/2025-06/90s90s_team_collage.jpg" />
@@ -1740,12 +1513,7 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <desc>Driving synth baselines and dance anthems from Gigi D'Agostino, La Bouche, Mr. President, Snap!, and U96.</desc>
     <icon src="https://images.90s90s.de/files/2025-06/90s90s_team_collage.jpg" />
   </programme>
-  <programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="90s90s-digital">
-    <title>Real 90s Nonstop</title>
-    <desc>Non-stop 90s anthems, pop classics, and dance hits through the day and night without interruption.</desc>
-    <icon src="https://images.90s90s.de/files/2025-06/90s90s_team_collage.jpg" />
-  </programme>
-  <programme start="20270102230000 +0000" stop="20270103050000 +0000" channel="90s90s-digital">
+  <programme start="20270102220000 +0000" stop="20270103050000 +0000" channel="90s90s-digital">
     <title>Real 90s Nonstop</title>
     <desc>Non-stop 90s anthems, pop classics, and dance hits through the day and night without interruption.</desc>
     <icon src="https://images.90s90s.de/files/2025-06/90s90s_team_collage.jpg" />
@@ -1784,246 +1552,6 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <display-name>BBC World Service</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
   </channel>
-  <programme start="20261230010000 +0000" stop="20261230010600 +0000" channel="bbc-radio">
-    <title>BBC News</title>
-    <desc>The latest five minute news bulletin from BBC World Service.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230010600 +0000" stop="20261230020000 +0000" channel="bbc-radio">
-    <title>The Arts Hour</title>
-    <desc>Director Lukas Dhont on Coward Nikki chats to the Belgium filmmaker about his new romantic drama set in World War One (R)</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230020000 +0000" stop="20261230020600 +0000" channel="bbc-radio">
-    <title>BBC News</title>
-    <desc>The latest five minute news bulletin from BBC World Service.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230020600 +0000" stop="20261230023000 +0000" channel="bbc-radio">
-    <title>The Newsroom</title>
-    <desc>The world's Newsroom brings you global events as they happen</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230023000 +0000" stop="20261230023200 +0000" channel="bbc-radio">
-    <title>BBC News Summary</title>
-    <desc>The latest two minute news summary from BBC World Service.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230023200 +0000" stop="20261230030000 +0000" channel="bbc-radio">
-    <title>The Global Story</title>
-    <desc>How the ‘Godzilla’ El Niño could change the world From famines to revolutions, El Niño has influenced more than just the climate. (R)</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230030000 +0000" stop="20261230030600 +0000" channel="bbc-radio">
-    <title>BBC News</title>
-    <desc>The latest five minute news bulletin from BBC World Service.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230030600 +0000" stop="20261230033000 +0000" channel="bbc-radio">
-    <title>The Newsroom</title>
-    <desc>The world's Newsroom brings you global events as they happen</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230033000 +0000" stop="20261230033200 +0000" channel="bbc-radio">
-    <title>BBC News Summary</title>
-    <desc>The latest two minute news summary from BBC World Service.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230033200 +0000" stop="20261230040000 +0000" channel="bbc-radio">
-    <title>The Climate Question</title>
-    <desc>What do ice cores tell us about climate change? Uncovering the secrets of ice cores and our changing climate with two world experts (R)</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230040000 +0000" stop="20261230040600 +0000" channel="bbc-radio">
-    <title>BBC News</title>
-    <desc>The latest five minute news bulletin from BBC World Service.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230040600 +0000" stop="20261230045000 +0000" channel="bbc-radio">
-    <title>Outlook</title>
-    <desc>The Karachi club rocker who reshaped Pakistani pop Musician Nizar Lalani overcame prohibition to work with Pakistan’s biggest music legends  (R)</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230045000 +0000" stop="20261230050000 +0000" channel="bbc-radio">
-    <title>Witness History</title>
-    <desc>Nick Park: How I created Wallace &amp; Gromit In 1982, a young animator began work on a student film that became a global success (R)</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230050000 +0000" stop="20261230050600 +0000" channel="bbc-radio">
-    <title>BBC News</title>
-    <desc>The latest five minute news bulletin from BBC World Service.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230050600 +0000" stop="20261230053000 +0000" channel="bbc-radio">
-    <title>The Newsroom</title>
-    <desc>The world's Newsroom brings you global events as they happen</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230053000 +0000" stop="20261230053200 +0000" channel="bbc-radio">
-    <title>BBC News Summary</title>
-    <desc>The latest two minute news summary from BBC World Service.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230053200 +0000" stop="20261230060000 +0000" channel="bbc-radio">
-    <title>13 Minutes: Trouble with Hubble</title>
-    <desc>Trouble with Hubble, 13 Minutes: Trouble with Hubble 2/4 Astronauts race against the clock to release the telescope into space.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230060000 +0000" stop="20261230060600 +0000" channel="bbc-radio">
-    <title>BBC News</title>
-    <desc>The latest five minute news bulletin from BBC World Service.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230060600 +0000" stop="20261230070000 +0000" channel="bbc-radio">
-    <title>Newsday</title>
-    <desc>US defends attack on Cuba The US has come under fierce criticism from China and Russia at an emergency UN meeting.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230070000 +0000" stop="20261230070600 +0000" channel="bbc-radio">
-    <title>BBC News</title>
-    <desc>The latest five minute news bulletin from BBC World Service.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230070600 +0000" stop="20261230080000 +0000" channel="bbc-radio">
-    <title>Newsday</title>
-    <desc>At the United Nations the US defends its Cuba strikes The US has come under fierce criticism from China and Russia at an emergency UN meeting.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230080000 +0000" stop="20261230080600 +0000" channel="bbc-radio">
-    <title>BBC News</title>
-    <desc>The latest five minute news bulletin from BBC World Service.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230080600 +0000" stop="20261230090000 +0000" channel="bbc-radio">
-    <title>Newsday</title>
-    <desc>Live news, business and sport from around the world.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230090000 +0000" stop="20261230090600 +0000" channel="bbc-radio">
-    <title>BBC News</title>
-    <desc>The latest five minute news bulletin from BBC World Service.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230090600 +0000" stop="20261230093000 +0000" channel="bbc-radio">
-    <title>The Interview</title>
-    <desc>2026 on The Interview A special episode of The Interview featuring three compelling conversations from 2026</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230093000 +0000" stop="20261230093200 +0000" channel="bbc-radio">
-    <title>BBC News Summary</title>
-    <desc>The latest two minute news summary from BBC World Service.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230093200 +0000" stop="20261230095000 +0000" channel="bbc-radio">
-    <title>Business Daily</title>
-    <desc>Founders: How I learnt about money Successful entrepreneurs tell us how they learnt about money</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230095000 +0000" stop="20261230100000 +0000" channel="bbc-radio">
-    <title>Witness History</title>
-    <desc>Robert Ripley: Building the Believe It or Not! Empire In December 1918, cartoonist Robert Ripley devised a money-winning format</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230100000 +0000" stop="20261230100600 +0000" channel="bbc-radio">
-    <title>BBC News</title>
-    <desc>The latest five minute news bulletin from BBC World Service.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230100600 +0000" stop="20261230103000 +0000" channel="bbc-radio">
-    <title>The Newsroom</title>
-    <desc>The world's Newsroom brings you global events as they happen</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230103000 +0000" stop="20261230103200 +0000" channel="bbc-radio">
-    <title>BBC News Summary</title>
-    <desc>The latest two minute news summary from BBC World Service.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230103200 +0000" stop="20261230110000 +0000" channel="bbc-radio">
-    <title>The Climate Question</title>
-    <desc>What do ice cores tell us about climate change? Uncovering the secrets of ice cores and our changing climate with two world experts (R)</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230110000 +0000" stop="20261230110600 +0000" channel="bbc-radio">
-    <title>BBC News</title>
-    <desc>The latest five minute news bulletin from BBC World Service.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230110600 +0000" stop="20261230120000 +0000" channel="bbc-radio">
-    <title>The Documentary</title>
-    <desc>Michael Caine on camera A tribute to the British film actor Sir Michael Caine, who died in December 2026 aged 93 (R)</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230120000 +0000" stop="20261230120600 +0000" channel="bbc-radio">
-    <title>BBC News</title>
-    <desc>The latest five minute news bulletin from BBC World Service.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230120600 +0000" stop="20261230123000 +0000" channel="bbc-radio">
-    <title>The Newsroom</title>
-    <desc>The world's Newsroom brings you global events as they happen</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230123000 +0000" stop="20261230123200 +0000" channel="bbc-radio">
-    <title>BBC News Summary</title>
-    <desc>The latest two minute news summary from BBC World Service.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230123200 +0000" stop="20261230130000 +0000" channel="bbc-radio">
-    <title>The Global Story</title>
-    <desc>What are UFO hunters really searching for? The US government has reignited interest in UFOs. What deeper meaning are people seeking? (R)</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230130000 +0000" stop="20261230130600 +0000" channel="bbc-radio">
-    <title>BBC News</title>
-    <desc>The latest five minute news bulletin from BBC World Service.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230130600 +0000" stop="20261230135000 +0000" channel="bbc-radio">
-    <title>Outlook</title>
-    <desc>My year living alone in a lighthouse Sailor Veronica Skotnes felt most at home at sea, but a deserted island drew her in</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230135000 +0000" stop="20261230140000 +0000" channel="bbc-radio">
-    <title>Witness History</title>
-    <desc>Robert Ripley: Building the Believe It or Not! Empire In December 1918, cartoonist Robert Ripley devised a money-winning format (R)</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230140000 +0000" stop="20261230140600 +0000" channel="bbc-radio">
-    <title>BBC News</title>
-    <desc>The latest five minute news bulletin from BBC World Service.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230140600 +0000" stop="20261230143000 +0000" channel="bbc-radio">
-    <title>The Newsroom</title>
-    <desc>The world's Newsroom brings you global events as they happen</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230143000 +0000" stop="20261230143200 +0000" channel="bbc-radio">
-    <title>BBC News Summary</title>
-    <desc>The latest two minute news summary from BBC World Service.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230143200 +0000" stop="20261230150000 +0000" channel="bbc-radio">
-    <title>13 Minutes: Trouble with Hubble</title>
-    <desc>Trouble with Hubble, 13 Minutes: Trouble with Hubble 2/4 Astronauts race against the clock to release the telescope into space. (R)</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230150000 +0000" stop="20261230150600 +0000" channel="bbc-radio">
-    <title>BBC News</title>
-    <desc>The latest five minute news bulletin from BBC World Service.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230150600 +0000" stop="20261230160000 +0000" channel="bbc-radio">
-    <title>Newshour</title>
-    <desc>Interviews, news and analysis of the day’s global events.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
-  <programme start="20261230160000 +0000" stop="20261230160600 +0000" channel="bbc-radio">
-    <title>BBC News</title>
-    <desc>The latest five minute news bulletin from BBC World Service.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/2/2c/BBC_World_Service_2022_%28Boxed%29.svg" />
-  </programme>
   <programme start="20261230160600 +0000" stop="20261230163000 +0000" channel="bbc-radio">
     <title>The Interview</title>
     <desc>2026 on The Interview A special episode of The Interview featuring three compelling conversations from 2026 (R)</desc>
@@ -4263,16 +3791,6 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <display-name>WLS AM 890</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/d/d5/WLS_%28AM%29_logo.png" />
   </channel>
-  <programme start="20261230060000 +0000" stop="20261230110000 +0000" channel="wls">
-    <title>Red Eye Radio</title>
-    <desc>Overnight talk with Gary McNamara and Eric Harley covering news, trucking, and national headlines. Broadcast live from Chicago on WLS AM 890.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/d/d5/WLS_%28AM%29_logo.png" />
-  </programme>
-  <programme start="20261230110000 +0000" stop="20261230150000 +0000" channel="wls">
-    <title>The Steve Cochran Show</title>
-    <desc>Chicago morning news, traffic, weather, and candid conversation with Steve Cochran. Broadcast live from Chicago on WLS AM 890.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/d/d5/WLS_%28AM%29_logo.png" />
-  </programme>
   <programme start="20261230150000 +0000" stop="20261230170000 +0000" channel="wls">
     <title>The Dan Bongino Show</title>
     <desc>Dan Bongino tackles the biggest political headlines and cultural news with no-holds-barred commentary. Broadcast live from Chicago on WLS AM 890.</desc>
@@ -4547,21 +4065,6 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <display-name>930 AM KMPT Missoula</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/d/db/KMPT_930AM_logo.png" />
   </channel>
-  <programme start="20261230070000 +0000" stop="20261230110000 +0000" channel="kmpt">
-    <title>Red Eye Radio</title>
-    <desc>Dedicated to long-haul truckers and late-night listeners, Eric Harley and Gary McNamara cover overnight news, trucking issues, politics, and lifestyle topics.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/d/db/KMPT_930AM_logo.png" />
-  </programme>
-  <programme start="20261230110000 +0000" stop="20261230130000 +0000" channel="kmpt">
-    <title>O'Connor &amp; Company</title>
-    <desc>Larry O'Connor brings sharp political wit, morning headlines, Beltway insights, and engaging banter to kick off the day.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/d/db/KMPT_930AM_logo.png" />
-  </programme>
-  <programme start="20261230130000 +0000" stop="20261230140000 +0000" channel="kmpt">
-    <title>Dan Bongino</title>
-    <desc>Former Secret Service agent and NYPD officer Dan Bongino examines top political battles, intelligence news, and constitutional principles.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/d/db/KMPT_930AM_logo.png" />
-  </programme>
   <programme start="20261230140000 +0000" stop="20261230170000 +0000" channel="kmpt">
     <title>Montana Talks</title>
     <desc>Aaron Flint hosts Montana's premiere statewide morning talk show covering state politics, local community issues, outdoor traditions, and conversations with Montana leaders.</desc>
@@ -4597,12 +4100,7 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <desc>Jack Armstrong and Joe Getty mix contemporary politics, pop culture, news satire, and common-sense humor into their daily broadcast.</desc>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/d/db/KMPT_930AM_logo.png" />
   </programme>
-  <programme start="20261231060000 +0000" stop="20261231070000 +0000" channel="kmpt">
-    <title>Red Eye Radio</title>
-    <desc>Dedicated to long-haul truckers and late-night listeners, Eric Harley and Gary McNamara cover overnight news, trucking issues, politics, and lifestyle topics.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/d/db/KMPT_930AM_logo.png" />
-  </programme>
-  <programme start="20261231070000 +0000" stop="20261231110000 +0000" channel="kmpt">
+  <programme start="20261231060000 +0000" stop="20261231110000 +0000" channel="kmpt">
     <title>Red Eye Radio</title>
     <desc>Dedicated to long-haul truckers and late-night listeners, Eric Harley and Gary McNamara cover overnight news, trucking issues, politics, and lifestyle topics.</desc>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/d/db/KMPT_930AM_logo.png" />
@@ -4652,12 +4150,7 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <desc>Jack Armstrong and Joe Getty mix contemporary politics, pop culture, news satire, and common-sense humor into their daily broadcast.</desc>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/d/db/KMPT_930AM_logo.png" />
   </programme>
-  <programme start="20270101060000 +0000" stop="20270101070000 +0000" channel="kmpt">
-    <title>Red Eye Radio</title>
-    <desc>Dedicated to long-haul truckers and late-night listeners, Eric Harley and Gary McNamara cover overnight news, trucking issues, politics, and lifestyle topics.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/d/db/KMPT_930AM_logo.png" />
-  </programme>
-  <programme start="20270101070000 +0000" stop="20270101110000 +0000" channel="kmpt">
+  <programme start="20270101060000 +0000" stop="20270101110000 +0000" channel="kmpt">
     <title>Red Eye Radio</title>
     <desc>Dedicated to long-haul truckers and late-night listeners, Eric Harley and Gary McNamara cover overnight news, trucking issues, politics, and lifestyle topics.</desc>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/d/db/KMPT_930AM_logo.png" />
@@ -4707,12 +4200,7 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <desc>Jack Armstrong and Joe Getty mix contemporary politics, pop culture, news satire, and common-sense humor into their daily broadcast.</desc>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/d/db/KMPT_930AM_logo.png" />
   </programme>
-  <programme start="20270102060000 +0000" stop="20270102070000 +0000" channel="kmpt">
-    <title>Red Eye Radio</title>
-    <desc>Dedicated to long-haul truckers and late-night listeners, Eric Harley and Gary McNamara cover overnight news, trucking issues, politics, and lifestyle topics.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/d/db/KMPT_930AM_logo.png" />
-  </programme>
-  <programme start="20270102070000 +0000" stop="20270102110000 +0000" channel="kmpt">
+  <programme start="20270102060000 +0000" stop="20270102110000 +0000" channel="kmpt">
     <title>Red Eye Radio</title>
     <desc>Dedicated to long-haul truckers and late-night listeners, Eric Harley and Gary McNamara cover overnight news, trucking issues, politics, and lifestyle topics.</desc>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/d/db/KMPT_930AM_logo.png" />
@@ -4757,12 +4245,7 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <desc>Practical financial advice on eliminating debt, building wealth, smart budgeting, and navigating life's everyday money dilemmas.</desc>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/d/db/KMPT_930AM_logo.png" />
   </programme>
-  <programme start="20270103060000 +0000" stop="20270103070000 +0000" channel="kmpt">
-    <title>Red Eye Radio</title>
-    <desc>Dedicated to long-haul truckers and late-night listeners, Eric Harley and Gary McNamara cover overnight news, trucking issues, politics, and lifestyle topics.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/d/db/KMPT_930AM_logo.png" />
-  </programme>
-  <programme start="20270103070000 +0000" stop="20270103110000 +0000" channel="kmpt">
+  <programme start="20270103060000 +0000" stop="20270103110000 +0000" channel="kmpt">
     <title>Red Eye Radio</title>
     <desc>Dedicated to long-haul truckers and late-night listeners, Eric Harley and Gary McNamara cover overnight news, trucking issues, politics, and lifestyle topics.</desc>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/d/db/KMPT_930AM_logo.png" />
@@ -4817,12 +4300,7 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <desc>Practical financial advice on eliminating debt, building wealth, smart budgeting, and navigating life's everyday money dilemmas.</desc>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/d/db/KMPT_930AM_logo.png" />
   </programme>
-  <programme start="20270104060000 +0000" stop="20270104070000 +0000" channel="kmpt">
-    <title>Red Eye Radio</title>
-    <desc>Dedicated to long-haul truckers and late-night listeners, Eric Harley and Gary McNamara cover overnight news, trucking issues, politics, and lifestyle topics.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/d/db/KMPT_930AM_logo.png" />
-  </programme>
-  <programme start="20270104070000 +0000" stop="20270104110000 +0000" channel="kmpt">
+  <programme start="20270104060000 +0000" stop="20270104110000 +0000" channel="kmpt">
     <title>Red Eye Radio</title>
     <desc>Dedicated to long-haul truckers and late-night listeners, Eric Harley and Gary McNamara cover overnight news, trucking issues, politics, and lifestyle topics.</desc>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/d/db/KMPT_930AM_logo.png" />
@@ -4872,12 +4350,7 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <desc>Jack Armstrong and Joe Getty mix contemporary politics, pop culture, news satire, and common-sense humor into their daily broadcast.</desc>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/d/db/KMPT_930AM_logo.png" />
   </programme>
-  <programme start="20270105060000 +0000" stop="20270105070000 +0000" channel="kmpt">
-    <title>Red Eye Radio</title>
-    <desc>Dedicated to long-haul truckers and late-night listeners, Eric Harley and Gary McNamara cover overnight news, trucking issues, politics, and lifestyle topics.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/d/db/KMPT_930AM_logo.png" />
-  </programme>
-  <programme start="20270105070000 +0000" stop="20270105110000 +0000" channel="kmpt">
+  <programme start="20270105060000 +0000" stop="20270105110000 +0000" channel="kmpt">
     <title>Red Eye Radio</title>
     <desc>Dedicated to long-haul truckers and late-night listeners, Eric Harley and Gary McNamara cover overnight news, trucking issues, politics, and lifestyle topics.</desc>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/d/db/KMPT_930AM_logo.png" />
@@ -4936,21 +4409,6 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <display-name>ESPN 1000 WMVP</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/a/a6/ESPNRadio_1000_2012.png" />
   </channel>
-  <programme start="20261230060000 +0000" stop="20261230110000 +0000" channel="wmvp-espn-1000">
-    <title>SportsCenter AllNight</title>
-    <desc>National ESPN Radio overnight coverage featuring comprehensive highlights, breaking sports news, and game recaps from across the country.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/a/a6/ESPNRadio_1000_2012.png" />
-  </programme>
-  <programme start="20261230110000 +0000" stop="20261230120000 +0000" channel="wmvp-espn-1000">
-    <title>Unsportsmanlike</title>
-    <desc>Evan Cohen, Chris Canty, and Michelle Smallmon wake up sports fans across America with high-energy morning headlines and lively debate.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/a/a6/ESPNRadio_1000_2012.png" />
-  </programme>
-  <programme start="20261230120000 +0000" stop="20261230150000 +0000" channel="wmvp-espn-1000">
-    <title>Kap &amp; J.Hood</title>
-    <desc>David Kaplan and Jonathan Hood set Chicago's sports agenda with candid opinions, insider reporting, and passionate debates on Bears, Bulls, Cubs, and White Sox.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/a/a6/ESPNRadio_1000_2012.png" />
-  </programme>
   <programme start="20261230150000 +0000" stop="20261230180000 +0000" channel="wmvp-espn-1000">
     <title>Carmen &amp; Jurko</title>
     <desc>Carmen DeFalco and former Chicago Bear John Jurkovic deliver a signature mix of sports analysis, player insight, pop culture, and unapologetic Chicago humor.</desc>
@@ -5199,18 +4657,6 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
   <channel id="bluegrass-country">
     <display-name>Bluegrass Country</display-name>
   </channel>
-  <programme start="20261230050000 +0000" stop="20261230060000 +0000" channel="bluegrass-country">
-    <title>Bluegrass Signal</title>
-    <desc>Host Peter Thompson explores the rich heritage and future of bluegrass music with archival recordings and regional pickers.</desc>
-  </programme>
-  <programme start="20261230060000 +0000" stop="20261230120000 +0000" channel="bluegrass-country">
-    <title>Bluegrass Overnight</title>
-    <desc>Continuous traditional, progressive, and acoustic bluegrass keeping you company throughout the overnight hours.</desc>
-  </programme>
-  <programme start="20261230120000 +0000" stop="20261230150000 +0000" channel="bluegrass-country">
-    <title>A Bluegrass Morning</title>
-    <desc>Host Jonathan Fine starts your day with a mix of traditional and contemporary bluegrass, chart-toppers, and all-time classics.</desc>
-  </programme>
   <programme start="20261230150000 +0000" stop="20261230170000 +0000" channel="bluegrass-country">
     <title>The Eddie Stubbs Show</title>
     <desc>Country Music Hall of Fame broadcaster Eddie Stubbs brings legendary vintage country and traditional bluegrass classics.</desc>
@@ -5231,11 +4677,7 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <title>Stained Glass Bluegrass</title>
     <desc>Classic bluegrass gospel, sacred acoustic songs, and mountain harmonies on Sunday and Wednesday mornings.</desc>
   </programme>
-  <programme start="20261231030000 +0000" stop="20261231050000 +0000" channel="bluegrass-country">
-    <title>Banks of the Ohio</title>
-    <desc>Interviews, performance sessions, and historical perspectives celebrating the pioneers of bluegrass music.</desc>
-  </programme>
-  <programme start="20261231050000 +0000" stop="20261231060000 +0000" channel="bluegrass-country">
+  <programme start="20261231030000 +0000" stop="20261231060000 +0000" channel="bluegrass-country">
     <title>Banks of the Ohio</title>
     <desc>Interviews, performance sessions, and historical perspectives celebrating the pioneers of bluegrass music.</desc>
   </programme>
@@ -5267,11 +4709,7 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <title>Americana Breakdown</title>
     <desc>Art Hanson showcases the best in roots, alt-country, blues, and bluegrass singer-songwriters.</desc>
   </programme>
-  <programme start="20270101030000 +0000" stop="20270101050000 +0000" channel="bluegrass-country">
-    <title>Banks of the Ohio</title>
-    <desc>Interviews, performance sessions, and historical perspectives celebrating the pioneers of bluegrass music.</desc>
-  </programme>
-  <programme start="20270101050000 +0000" stop="20270101060000 +0000" channel="bluegrass-country">
+  <programme start="20270101030000 +0000" stop="20270101060000 +0000" channel="bluegrass-country">
     <title>Banks of the Ohio</title>
     <desc>Interviews, performance sessions, and historical perspectives celebrating the pioneers of bluegrass music.</desc>
   </programme>
@@ -5303,11 +4741,7 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <title>All Kinds of Country with Sully Roddy</title>
     <desc>From classic country and honky-tonk to roots rock and Americana with legendary broadcaster Sully Roddy.</desc>
   </programme>
-  <programme start="20270102030000 +0000" stop="20270102050000 +0000" channel="bluegrass-country">
-    <title>The Craig Harris Show</title>
-    <desc>A vibrant blend of contemporary roots, traditional pickers, and progressive acoustic sounds.</desc>
-  </programme>
-  <programme start="20270102050000 +0000" stop="20270102060000 +0000" channel="bluegrass-country">
+  <programme start="20270102030000 +0000" stop="20270102060000 +0000" channel="bluegrass-country">
     <title>The Craig Harris Show</title>
     <desc>A vibrant blend of contemporary roots, traditional pickers, and progressive acoustic sounds.</desc>
   </programme>
@@ -5391,11 +4825,7 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <title>American Routes</title>
     <desc>Host Nick Spitzer explores the shared heritage of American vernacular music, from bluegrass and blues to Cajun and soul.</desc>
   </programme>
-  <programme start="20270104040000 +0000" stop="20270104050000 +0000" channel="bluegrass-country">
-    <title>Freight Train Boogie</title>
-    <desc>Americana, alt-country, blues, and roots rock hosted by Sully Roddy to power your late evening.</desc>
-  </programme>
-  <programme start="20270104050000 +0000" stop="20270104060000 +0000" channel="bluegrass-country">
+  <programme start="20270104040000 +0000" stop="20270104060000 +0000" channel="bluegrass-country">
     <title>Freight Train Boogie</title>
     <desc>Americana, alt-country, blues, and roots rock hosted by Sully Roddy to power your late evening.</desc>
   </programme>
@@ -5475,36 +4905,6 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <display-name>FOX News Radio</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
   </channel>
-  <programme start="20261230060000 +0000" stop="20261230070000 +0000" channel="fox-news-radio">
-    <title>Gutfeld! (Encore)</title>
-    <desc>Greg Gutfeld examines the news of the day with a satiric and humorous spin alongside guests.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
-  </programme>
-  <programme start="20261230070000 +0000" stop="20261230080000 +0000" channel="fox-news-radio">
-    <title>The Ingraham Angle (Encore)</title>
-    <desc>Laura Ingraham cuts through the Washington spin to examine policy, culture, and current affairs.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
-  </programme>
-  <programme start="20261230080000 +0000" stop="20261230110000 +0000" channel="fox-news-radio">
-    <title>FOX News Radio Overnight</title>
-    <desc>Headlines, analysis, and top stories from FOX News Radio.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
-  </programme>
-  <programme start="20261230110000 +0000" stop="20261230120000 +0000" channel="fox-news-radio">
-    <title>FOX News Rundown</title>
-    <desc>A deeper look at the major stories shaping the national conversation.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
-  </programme>
-  <programme start="20261230120000 +0000" stop="20261230130000 +0000" channel="fox-news-radio">
-    <title>Gutfeld! (Encore)</title>
-    <desc>Greg Gutfeld examines the news of the day with a satiric and humorous spin alongside guests.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
-  </programme>
-  <programme start="20261230130000 +0000" stop="20261230140000 +0000" channel="fox-news-radio">
-    <title>Jesse Watters Primetime (Encore)</title>
-    <desc>Jesse Watters takes a unique look at American news, politics, and culture.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Fox_News_Radio_logo.png" />
-  </programme>
   <programme start="20261230140000 +0000" stop="20261230170000 +0000" channel="fox-news-radio">
     <title>The Brian Kilmeade Show</title>
     <desc>Brian Kilmeade discusses breaking news, politics, sports, and entertainment.</desc>
@@ -5964,21 +5364,6 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <display-name>WSM 650 AM Nashville</display-name>
     <icon src="https://wsmradio.com/wp-content/uploads/sites/10/2025/04/WSM-Page-Shows-09.jpg" />
   </channel>
-  <programme start="20261230060000 +0000" stop="20261230110000 +0000" channel="wsm">
-    <title>Late Nights with Lexi</title>
-    <desc>Overnights with Lexi Carter featuring classic country, station heritage cuts, and late-night listener favorites from Music City.</desc>
-    <icon src="https://wsmradio.com/wp-content/uploads/sites/10/2025/04/WSM-Page-Shows-09.jpg" />
-  </programme>
-  <programme start="20261230110000 +0000" stop="20261230113000 +0000" channel="wsm">
-    <title>WSM's Bluegrass Breakfast</title>
-    <desc>Start your morning with hard-driving traditional bluegrass, acoustic favorites, and legendary pickers.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/0/08/WSM_Radio_logo.svg" />
-  </programme>
-  <programme start="20261230120000 +0000" stop="20261230160000 +0000" channel="wsm">
-    <title>The Kelly Sutton Show</title>
-    <desc>Mornings on WSM featuring country music hits, artist interviews, industry news, and lively morning conversation with CMA-award-winning host Kelly Sutton.</desc>
-    <icon src="https://wsmradio.com/wp-content/uploads/sites/10/2026/07/WSM_KS_Show_Website_Tile_500x500.png" />
-  </programme>
   <programme start="20261230160000 +0000" stop="20261230210000 +0000" channel="wsm">
     <title>WSM at Work</title>
     <desc>The best mix of classic and contemporary country favorites keeping you company throughout the workday from Nashville.</desc>
@@ -6109,12 +5494,7 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <desc>Grammy-nominated duo Jamie Dailey and Darrin Vincent showcase bluegrass, traditional country, and Southern gospel music.</desc>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/0/08/WSM_Radio_logo.svg" />
   </programme>
-  <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="wsm">
-    <title>Golden Era of the Grand Ole Opry</title>
-    <desc>Live broadcast of the world-famous country music show from the Grand Ole Opry House in Nashville.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/0/08/WSM_Radio_logo.svg" />
-  </programme>
-  <programme start="20270103060000 +0000" stop="20270103070000 +0000" channel="wsm">
+  <programme start="20270103050000 +0000" stop="20270103070000 +0000" channel="wsm">
     <title>Golden Era of the Grand Ole Opry</title>
     <desc>Live broadcast of the world-famous country music show from the Grand Ole Opry House in Nashville.</desc>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/0/08/WSM_Radio_logo.svg" />
@@ -6238,26 +5618,6 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
     <display-name>Relic Radio</display-name>
     <icon src="https://www.relicradio.com/otr/wp-content/uploads/2023/04/logo23.png" />
   </channel>
-  <programme start="20261230000000 +0000" stop="20261230040000 +0000" channel="relic-radio---old-time-radio">
-    <title>The Horror! &amp; Late Night Chillers</title>
-    <desc>Late-night vintage horror, supernatural thrillers, and eerie broadcasts from Lights Out, Suspense, and Quiet Please.</desc>
-    <icon src="https://www.relicradio.com/otr/wp-content/uploads/2023/04/logo23.png" />
-  </programme>
-  <programme start="20261230040000 +0000" stop="20261230080000 +0000" channel="relic-radio---old-time-radio">
-    <title>Classic Comedy &amp; Morning Serials</title>
-    <desc>Early morning laughs, variety shows, and classic serialized radio adventures from the Golden Age of broadcasting.</desc>
-    <icon src="https://www.relicradio.com/otr/wp-content/uploads/2023/04/logo23.png" />
-  </programme>
-  <programme start="20261230080000 +0000" stop="20261230120000 +0000" channel="relic-radio---old-time-radio">
-    <title>Case Closed! Hardboiled Detectives</title>
-    <desc>Classic radio gumshoes and crime-solvers including Dragnet, Philip Marlowe, Sam Spade, and Johnny Dollar.</desc>
-    <icon src="https://www.relicradio.com/otr/wp-content/uploads/2023/04/logo23.png" />
-  </programme>
-  <programme start="20261230120000 +0000" stop="20261230160000 +0000" channel="relic-radio---old-time-radio">
-    <title>Strange Tales &amp; Twilight Radio</title>
-    <desc>Unexplained mysteries, bizarre occurrences, atmospheric noir, and vintage mystery theatre dramatizations.</desc>
-    <icon src="https://www.relicradio.com/otr/wp-content/uploads/2023/04/logo23.png" />
-  </programme>
   <programme start="20261230160000 +0000" stop="20261230200000 +0000" channel="relic-radio---old-time-radio">
     <title>Science Fiction &amp; The Unknown</title>
     <desc>Golden age sci-fi and speculative audio adventures featuring X Minus One, Dimension X, and Exploring Tomorrow.</desc>
@@ -6451,14 +5811,6 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
   <channel id="irish-pub-radio">
     <display-name>Irish Pub Radio</display-name>
   </channel>
-  <programme start="20261230060000 +0000" stop="20261230110000 +0000" channel="irish-pub-radio">
-    <title>Overnight in the Snug</title>
-    <desc>Late-night Irish folk ballads, acoustic tunes, and storytelling songs direct from Ireland.</desc>
-  </programme>
-  <programme start="20261230110000 +0000" stop="20261230150000 +0000" channel="irish-pub-radio">
-    <title>Morning Mist &amp; Melodies</title>
-    <desc>Traditional Irish acoustic classics, tin whistle airs, and folk anthems to greet the day.</desc>
-  </programme>
   <programme start="20261230150000 +0000" stop="20261230190000 +0000" channel="irish-pub-radio">
     <title>The Craic &amp; The Chorus</title>
     <desc>Popular Irish pub favorites, lively jigs, and rousing traditional singalongs.</desc>
@@ -6622,24 +5974,6 @@ Ambient Sleeping Pill. Internet radio streaming music for sleep, meditation or s
   <channel id="the-big-80s-station">
     <display-name>The Big 80s Station</display-name>
   </channel>
-  <programme start="20261230060000 +0000" stop="20261230090000 +0000" channel="the-big-80s-station">
-    <title>After Midnight</title>
-    <desc>Big hits and forgotten favorites from the 1980s for night owls and late-night listeners.
-
-The Big 80s Station. Playing the Big Hits from the Big City. Programmed by the people who were on your radio back in the day, featuring the biggest hits and favorite memories from the 1980s.</desc>
-  </programme>
-  <programme start="20261230090000 +0000" stop="20261230120000 +0000" channel="the-big-80s-station">
-    <title>Night Shift</title>
-    <desc>Non-stop 80s hits keeping the music going throughout the overnight hours.
-
-The Big 80s Station. Playing the Big Hits from the Big City. Programmed by the people who were on your radio back in the day, featuring the biggest hits and favorite memories from the 1980s.</desc>
-  </programme>
-  <programme start="20261230120000 +0000" stop="20261230150000 +0000" channel="the-big-80s-station">
-    <title>The Morning Rewind</title>
-    <desc>Wake up with the biggest and most familiar hits of the decade that defined pop radio.
-
-The Big 80s Station. Playing the Big Hits from the Big City. Programmed by the people who were on your radio back in the day, featuring the biggest hits and favorite memories from the 1980s.</desc>
-  </programme>
   <programme start="20261230150000 +0000" stop="20261230180000 +0000" channel="the-big-80s-station">
     <title>Totally 80s</title>
     <desc>Three decades later, the biggest songs of the 1980s still sound as fresh as ever.
@@ -6962,86 +6296,6 @@ The Big 80s Station. Playing the Big Hits from the Big City. Programmed by the p
     <display-name>WGN Radio 720</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/0/00/WGN_720_logo_for_site_2013_sized.png" />
   </channel>
-  <programme start="20261229070000 +0000" stop="20261229100000 +0000" channel="wgn-radio-720-am-chicago">
-    <title>The Other Side of Midnight with Walter Sterling</title>
-    <desc>The Other Side of Midnight with Walter Sterling. Broadcast live from Chicago on WGN Radio 720.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/0/00/WGN_720_logo_for_site_2013_sized.png" />
-  </programme>
-  <programme start="20261229100000 +0000" stop="20261229120000 +0000" channel="wgn-radio-720-am-chicago">
-    <title>WGN Early Morning News</title>
-    <desc>WGN Early Morning News. Broadcast live from Chicago on WGN Radio 720.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/0/00/WGN_720_logo_for_site_2013_sized.png" />
-  </programme>
-  <programme start="20261229120000 +0000" stop="20261229160000 +0000" channel="wgn-radio-720-am-chicago">
-    <title>Wendy Snyder filling in for Bob Sirott</title>
-    <desc>Wendy Snyder filling in for Bob Sirott. Broadcast live from Chicago on WGN Radio 720.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/0/00/WGN_720_logo_for_site_2013_sized.png" />
-  </programme>
-  <programme start="20261229160000 +0000" stop="20261229180000 +0000" channel="wgn-radio-720-am-chicago">
-    <title>John Williams</title>
-    <desc>John Williams. Broadcast live from Chicago on WGN Radio 720.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/0/00/WGN_720_logo_for_site_2013_sized.png" />
-  </programme>
-  <programme start="20261229180000 +0000" stop="20261229190000 +0000" channel="wgn-radio-720-am-chicago">
-    <title>Noon Business Lunch with John Williams</title>
-    <desc>Noon Business Lunch with John Williams. Broadcast live from Chicago on WGN Radio 720.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/0/00/WGN_720_logo_for_site_2013_sized.png" />
-  </programme>
-  <programme start="20261229190000 +0000" stop="20261229200000 +0000" channel="wgn-radio-720-am-chicago">
-    <title>John Williams</title>
-    <desc>John Williams. Broadcast live from Chicago on WGN Radio 720.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/0/00/WGN_720_logo_for_site_2013_sized.png" />
-  </programme>
-  <programme start="20261229200000 +0000" stop="20261230000000 +0000" channel="wgn-radio-720-am-chicago">
-    <title>Jon Hansen filling in for Lisa Dent</title>
-    <desc>Jon Hansen filling in for Lisa Dent. Broadcast live from Chicago on WGN Radio 720.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/0/00/WGN_720_logo_for_site_2013_sized.png" />
-  </programme>
-  <programme start="20261230000000 +0000" stop="20261230003000 +0000" channel="wgn-radio-720-am-chicago">
-    <title>Your Money Matters with Jon Hansen</title>
-    <desc>Your Money Matters with Jon Hansen. Broadcast live from Chicago on WGN Radio 720.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/0/00/WGN_720_logo_for_site_2013_sized.png" />
-  </programme>
-  <programme start="20261230003000 +0000" stop="20261230004500 +0000" channel="wgn-radio-720-am-chicago">
-    <title>Chicago Blackhawks Pregame</title>
-    <desc>Chicago Blackhawks Pregame. Broadcast live from Chicago on WGN Radio 720.</desc>
-    <icon src="https://a.espncdn.com/i/teamlogos/nhl/500/chi.png" />
-  </programme>
-  <programme start="20261230004500 +0000" stop="20261230010000 +0000" channel="wgn-radio-720-am-chicago">
-    <title>Northwestern Wildcats Pregame (Tonight’s game can be heard on</title>
-    <desc>Northwestern Wildcats Pregame (Tonight’s game can be heard on. Broadcast live from Chicago on WGN Radio 720.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/0/00/WGN_720_logo_for_site_2013_sized.png" />
-  </programme>
-  <programme start="20261230010000 +0000" stop="20261230030000 +0000" channel="wgn-radio-720-am-chicago">
-    <title>Chicago Blackhawks Hockey: Blackhawks vs. Vegas</title>
-    <desc>Chicago Blackhawks Hockey: Blackhawks vs. Vegas. Broadcast live from Chicago on WGN Radio 720.</desc>
-    <icon src="https://a.espncdn.com/i/teamlogos/nhl/500/chi.png" />
-  </programme>
-  <programme start="20261230010000 +0000" stop="20261230043000 +0000" channel="wgn-radio-720-am-chicago">
-    <title>Northwestern Wildcats Basketball: Northwestern vs. Chicago State (Tonight’s game can be heard on</title>
-    <desc>Northwestern Wildcats Basketball: Northwestern vs. Chicago State (Tonight’s game can be heard on. Broadcast live from Chicago on WGN Radio 720.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/0/00/WGN_720_logo_for_site_2013_sized.png" />
-  </programme>
-  <programme start="20261230043000 +0000" stop="20261230070000 +0000" channel="wgn-radio-720-am-chicago">
-    <title>Rollye James</title>
-    <desc>Rollye James. Broadcast live from Chicago on WGN Radio 720.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/0/00/WGN_720_logo_for_site_2013_sized.png" />
-  </programme>
-  <programme start="20261230070000 +0000" stop="20261230100000 +0000" channel="wgn-radio-720-am-chicago">
-    <title>The Other Side of Midnight with Walter Sterling</title>
-    <desc>The Other Side of Midnight with Walter Sterling. Broadcast live from Chicago on WGN Radio 720.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/0/00/WGN_720_logo_for_site_2013_sized.png" />
-  </programme>
-  <programme start="20261230100000 +0000" stop="20261230120000 +0000" channel="wgn-radio-720-am-chicago">
-    <title>WGN Early Morning News</title>
-    <desc>WGN Early Morning News. Broadcast live from Chicago on WGN Radio 720.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/0/00/WGN_720_logo_for_site_2013_sized.png" />
-  </programme>
-  <programme start="20261230120000 +0000" stop="20261230160000 +0000" channel="wgn-radio-720-am-chicago">
-    <title>Wendy Snyder filling in for Bob Sirott</title>
-    <desc>Wendy Snyder filling in for Bob Sirott. Broadcast live from Chicago on WGN Radio 720.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/0/00/WGN_720_logo_for_site_2013_sized.png" />
-  </programme>
   <programme start="20261230160000 +0000" stop="20261230180000 +0000" channel="wgn-radio-720-am-chicago">
     <title>John Williams</title>
     <desc>John Williams. Broadcast live from Chicago on WGN Radio 720.</desc>
@@ -7302,14 +6556,14 @@ The Big 80s Station. Playing the Big Hits from the Big City. Programmed by the p
     <desc>Northwestern Wildcats Pregame (Tonight’s game can be heard on. Broadcast live from Chicago on WGN Radio 720.</desc>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/0/00/WGN_720_logo_for_site_2013_sized.png" />
   </programme>
-  <programme start="20270104003000 +0000" stop="20270104023000 +0000" channel="wgn-radio-720-am-chicago">
-    <title>Hamp and O’B Postgame</title>
-    <desc>Hamp and O’B Postgame. Broadcast live from Chicago on WGN Radio 720.</desc>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/0/00/WGN_720_logo_for_site_2013_sized.png" />
-  </programme>
   <programme start="20270104003000 +0000" stop="20270104020000 +0000" channel="wgn-radio-720-am-chicago">
     <title>Northwestern Wildcats Basketball: Northwestern vs. Minnesota (Tonight’s game can be heard on</title>
     <desc>Northwestern Wildcats Basketball: Northwestern vs. Minnesota (Tonight’s game can be heard on. Broadcast live from Chicago on WGN Radio 720.</desc>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/0/00/WGN_720_logo_for_site_2013_sized.png" />
+  </programme>
+  <programme start="20270104003000 +0000" stop="20270104023000 +0000" channel="wgn-radio-720-am-chicago">
+    <title>Hamp and O’B Postgame</title>
+    <desc>Hamp and O’B Postgame. Broadcast live from Chicago on WGN Radio 720.</desc>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/0/00/WGN_720_logo_for_site_2013_sized.png" />
   </programme>
   <programme start="20270104020000 +0000" stop="20270104030000 +0000" channel="wgn-radio-720-am-chicago">
